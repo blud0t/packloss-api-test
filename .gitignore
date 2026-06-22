@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+allure-results/
+allure-report/
+.DS_Store
